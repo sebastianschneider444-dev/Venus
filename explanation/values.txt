@@ -1,0 +1,35 @@
+Deliverable 3)
+
+Literature values:
+M3 (plate): corr 0.454, RMS residual 27.02 mGal
+M2 (airy): corr 0.504, RMS residual 26.10 mGal
+M1 (none): corr 0.779, RMS residual 103.27 mGal
+Mathematicaly optimal crust density for the lowest residual gravity obtained with two methods which deliver the same result 
+Optimal rho_c, parabola   :   552.3 kg/m3
+Optimal rho_c, LS scaling :   552.3 kg/m3
+M3 (plate): corr 0.517, RMS residual 29.11 mGal
+M2 (airy): corr 0.546, RMS residual 29.12 mGal
+M1 (none): corr 0.779, RMS residual 18.80 mGal
+Because this density is so far from literature I elect not to use it in the next steps and use literature. Also the literature value is slightly better for M2 and M3
+
+
+Deliverable 4 and 5)
+Crustal thickness [km]       min     mean      max
+M1 (none )                 	23.4     25.7     35.5
+M2 (airy )                  	5.3     25.0    105.9
+M3 (plate)                  	8.8     25.0    103.9
+M2-M3: RMS 0.58 km, max 9.09 km | M2-M1: RMS 7.02 km
+
+Deliverable 6)
+M1, n = 2-40 : mean |log10(model/obs)| = 0.510
+M2, n = 2-40 : mean |log10(model/obs)| = 0.453
+M3, n = 2-40 : mean |log10(model/obs)| = 0.447
+M1, n = 41-120 : mean |log10(model/obs)| = 0.430
+M2, n = 41-120 : mean |log10(model/obs)| = 0.122
+M3, n = 41-120 : mean |log10(model/obs)| = 0.157
+
+
+
+
+
+	
